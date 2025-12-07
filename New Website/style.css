@@ -1,0 +1,23 @@
+@charset "utf-8";
+.container header {
+    background-color: #87CEEB;
+}
+.container header nav {
+    background-color: #87CEEB;
+}
+.container #hero {
+    background-image: url(images/%E9%BA%B5%E5%8C%85.jpg);
+}
+.container #about {
+    background-image: -webkit-linear-gradient(270deg,rgba(255,231,231,1.00) 0%,rgba(255,185,185,1.00) 0%,rgba(255,255,255,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(255,231,231,1.00) 0%,rgba(255,185,185,1.00) 0%,rgba(255,255,255,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(255,231,231,1.00) 0%,rgba(255,185,185,1.00) 0%,rgba(255,255,255,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(255,231,231,1.00) 0%,rgba(255,185,185,1.00) 0%,rgba(255,255,255,1.00) 100%);
+    text-align: center;
+}
+.container #contact {
+    background-image: url(images/%E9%BA%B5%E5%8C%85.jpg);
+}
+.container .banner {
+    background-image: url(images/parallax.jpg);
+}
